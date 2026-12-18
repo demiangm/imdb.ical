@@ -21,10 +21,22 @@ UID:269c84ca-d796-499c-a37b-b358222a2f14@269c.org
 URL:https://www.imdb.com/title/tt37118301/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:19940101
-SUMMARY:🎥 Olhar e Sensação
-UID:531a658a-ce4b-4691-888c-1525a672212a@531a.org
-URL:https://www.themoviedb.org/movie/282488/
+DTSTART;VALUE=DATE:20270902
+SUMMARY:🎥 In Love
+UID:ae297891-0309-4747-b117-d781eedf84b4@ae29.org
+URL:https://www.themoviedb.org/movie/1563800/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261220
+SUMMARY:🎥 Você Acredita em Lobisomens?
+UID:31928c26-8457-47fa-b379-3a795a5a7b7d@3192.org
+URL:https://www.themoviedb.org/movie/1578024/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🎥 Na Terra de Arto
+UID:af6833bf-baea-41fb-8e64-f10505cef8a5@af68.org
+URL:https://www.themoviedb.org/movie/1308910/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261219
@@ -33,16 +45,58 @@ UID:1ed04c37-c371-4b50-a121-f3c85d8b6dd9@1ed0.org
 URL:https://www.imdb.com/title/tt11995650/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270318
-SUMMARY:🎥 Sonic 4: O Filme
-UID:adeacecf-9ef0-4dd4-9581-28d05ec4cca3@adea.org
-URL:https://www.themoviedb.org/movie/1401586/
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🎥 Jumanji: Mundo Real
+UID:9d318b7d-ad52-4ccd-a880-f8cb5b613cf9@9d31.org
+URL:https://www.themoviedb.org/movie/1260649/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270422
+SUMMARY:🎥 Geni e o Zepelim
+UID:91b8da92-8e1b-46c7-ab25-dabdefa9b13a@91b8.org
+URL:https://www.themoviedb.org/movie/1249203/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+SUMMARY:🎥 Missão 171
+UID:1f9d082a-030e-45b5-a3b1-f0002b07b338@1f9d.org
+URL:https://www.themoviedb.org/movie/1557131/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🎥 A Sua Frente
+UID:ed8110fa-ca11-4781-a85a-a34433b800cd@ed81.org
+URL:https://www.themoviedb.org/movie/1643909/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+SUMMARY:🎥 Thomas Crown - A Arte do Crime
+UID:c8515dee-06b9-4497-877a-b6da928d9973@c851.org
+URL:https://www.themoviedb.org/movie/615121/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271202
-SUMMARY:🎥 Um Natal de Chocolate
-UID:cfb4cc8c-b6f5-4f92-a723-a85a3c1f6a45@cfb4.org
-URL:https://www.themoviedb.org/movie/1795194/
+SUMMARY:🎥 Starman
+UID:bd211ccf-f728-4ef8-844b-6ef15a4c8658@bd21.org
+URL:https://www.themoviedb.org/movie/1689544/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271014
+SUMMARY:🎥 The Mummy: Book of the Dead
+UID:5f2f11fe-03a7-4e6b-b1d6-bb14025e9f08@5f2f.org
+URL:https://www.themoviedb.org/movie/1574840/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270520
+SUMMARY:🎥 Chá Revelação
+UID:ac2e2f9b-772f-4ce7-91a6-328c851eb543@ac2e.org
+URL:https://www.themoviedb.org/movie/1421745/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 Tangles
+UID:d7c39290-6fa0-4f6e-8ecf-4a82ccf05318@d7c3.org
+URL:https://www.themoviedb.org/movie/1316999/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261225
@@ -51,196 +105,130 @@ UID:feeeb61a-51d3-497b-83f6-14946e650dc0@feee.org
 URL:https://www.imdb.com/title/tt30093348/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270311
-SUMMARY:🎥 The Chosen Crucifixion
-UID:48e98a3a-f8d8-48c2-a7a4-ed47742db675@48e9.org
-URL:https://www.themoviedb.org/movie/1487395/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:19810329
-SUMMARY:🎥 Amor\, Palavra Prostituta
-UID:2167a482-1041-487c-ad59-485f4941a27a@2167.org
-URL:https://www.themoviedb.org/movie/167463/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270304
-SUMMARY:🎥 Thomas Crown - A Arte do Crime
-UID:adf0c89f-ebf8-4ffb-856f-cc6024d519d4@adf0.org
-URL:https://www.themoviedb.org/movie/615121/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 SUMMARY:🎥 The Gallerist
 UID:3e52c11c-8810-4e03-a155-7bcd53d17db8@3e52.org
 URL:https://www.imdb.com/title/tt34382912/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270128
-SUMMARY:🎥 A Era do Gelo: Mundo de Lava
-UID:e9627138-3cdb-4e09-b838-cfc5891c1893@e962.org
-URL:https://www.themoviedb.org/movie/1384758/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 A Bola Preta
-UID:83b9ab93-e7d3-405d-b08b-6140f3615352@83b9.org
-URL:https://www.themoviedb.org/movie/1422041/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270218
-SUMMARY:🎥 The Comeback King
-UID:77123ef8-bd4c-432f-85a6-2517cea0d195@7712.org
-URL:https://www.themoviedb.org/movie/1466228/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270415
-SUMMARY:🎥 Monitor
-UID:1ae52c3b-c710-463c-a06c-ba66c76f98e5@1ae5.org
-URL:https://www.themoviedb.org/movie/1381087/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎥 Tigre de Papel
-UID:5cce3eb2-640e-495f-9cd3-1a2f549b8619@5cce.org
-URL:https://www.themoviedb.org/movie/1381273/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270401
-SUMMARY:🎥 Cartas para Deus
-UID:240d1da1-9930-4ae5-a85c-a731d2f09b44@240d.org
-URL:https://www.themoviedb.org/movie/1339423/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270610
-SUMMARY:🎥 Como Treinar o Seu Dragão 2
-UID:c4461ad8-eb24-4b54-9f3a-d7e4227ea42a@c446.org
-URL:https://www.themoviedb.org/movie/1458319/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270805
-SUMMARY:🎥 Tá Pago!
-UID:f505d50a-7cc4-47d3-b44b-918eb003c29d@f505.org
-URL:https://www.themoviedb.org/movie/1434796/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 Mouse
-UID:f7176c2d-a03f-4438-a3a3-0a264e4c2dc6@f717.org
-URL:https://www.imdb.com/title/tt13652154/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270506
-SUMMARY:🎥 A Lenda de Zelda
-UID:ed91941e-429f-4cb4-9172-0748d1707ad3@ed91.org
-URL:https://www.themoviedb.org/movie/1177369/
+DTSTART;VALUE=DATE:20270909
+SUMMARY:🎥 Moira
+UID:16d1be5d-384a-488a-9117-85d228c1701f@16d1.org
+URL:https://www.themoviedb.org/movie/1609846/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270101
 SUMMARY:🎥 Quando a Noite Brilha
-UID:130d8737-d880-48b0-adc8-ab4068d3a5c5@130d.org
+UID:64d2136b-7340-4ec1-b84b-d0b8f4383e44@64d2.org
 URL:https://www.themoviedb.org/movie/1701996/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 A Bola Preta
+UID:246346ab-da90-4801-93e8-68b9642445ae@2463.org
+URL:https://www.themoviedb.org/movie/1422041/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🎥 Vestígios
+UID:ea1d749d-aed4-4b78-8d49-19399d4515e4@ea1d.org
+URL:https://www.themoviedb.org/movie/1425859/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270218
 SUMMARY:🎥 Dark Horse
-UID:2987372c-ad6c-4003-86cd-c87b410de704@2987.org
+UID:34b733f2-527e-4a44-aecd-1ec836bcb132@34b7.org
 URL:https://www.themoviedb.org/movie/1523553/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270708
-SUMMARY:🎥 Chico Bento 2: Sardade
-UID:7f67e249-927f-4e01-8931-0bdb7d866eea@7f67.org
-URL:https://www.themoviedb.org/movie/1615375/
+DTSTART;VALUE=DATE:20270325
+SUMMARY:🎥 Godzilla e Kong: Supernova
+UID:5ed812ad-5469-4219-b569-4bc26bec0131@5ed8.org
+URL:https://www.themoviedb.org/movie/1288438/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 Hurricanna
-UID:9a9dd83f-f69d-4263-8cf4-0a553220c47d@9a9d.org
-URL:https://www.imdb.com/title/tt18068772/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:19771117
-SUMMARY:🎥 Guerra nas Estrelas
-UID:d06500e5-7ae3-4c52-85a0-56ad32ff3e05@d065.org
-URL:https://www.themoviedb.org/movie/11/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-SUMMARY:🎥 Se a Maré te Trouxe\, Fica
-UID:127c69ae-5041-4043-bd83-db8e3f91fab2@127c.org
-URL:https://www.themoviedb.org/movie/1506980/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-SUMMARY:🎥 Vinho Seco
-UID:98fbce2c-5936-4538-afe1-8ca2feb49d61@98fb.org
-URL:https://www.themoviedb.org/movie/1839262/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-SUMMARY:🎥 River: Morte Sem Rosto
-UID:f182293a-68cc-4dd5-9c23-4bf796c3beec@f182.org
-URL:https://www.themoviedb.org/movie/1520592/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 Search Party: Where's PawPaw?
-UID:3f885da1-7922-4319-80b3-2ede1e87579c@3f88.org
-URL:https://www.imdb.com/title/tt29730964/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270218
-SUMMARY:🎥 Mulher Desconhecida
-UID:81556866-4f87-43a4-9798-877404e624c1@8155.org
-URL:https://www.themoviedb.org/movie/1511780/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270318
-SUMMARY:🎥 Deixar a Vida Me Levar
-UID:0f0427a7-26b6-4811-996c-59b79d07e002@0f04.org
-URL:https://www.themoviedb.org/movie/1688072/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271202
-SUMMARY:🎥 Starman
-UID:5d19d102-ac61-4f81-aa13-2378fe856ef2@5d19.org
-URL:https://www.themoviedb.org/movie/1689544/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261214
-SUMMARY:🎥 Espiral
-UID:6a0719d0-672a-44b1-8801-11f3b40ca98b@6a07.org
-URL:https://www.themoviedb.org/movie/1872848/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270211
-SUMMARY:🎥 Pendulum
-UID:73e70c97-585c-42cb-bff2-32cdb30906be@73e7.org
-URL:https://www.themoviedb.org/movie/1380163/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270930
-SUMMARY:🎥 The Great Beyond
-UID:1c030cf4-74ac-4aef-91d5-e193e5567aa6@1c03.org
-URL:https://www.themoviedb.org/movie/1288211/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271007
-SUMMARY:🎥 The Haunting of Hotel Transylvania
-UID:7fdacbe1-1cca-4009-8275-fe4216daf342@7fda.org
-URL:https://www.themoviedb.org/movie/1615938/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270401
-SUMMARY:🎥 A Farsa do Sertão
-UID:89b6b0a5-29c5-4d1c-9738-92e761f388c5@89b6.org
-URL:https://www.themoviedb.org/movie/1617101/
+DTSTART;VALUE=DATE:20270902
+SUMMARY:🎥 Os Simpsons Contra o Futuro: O Filme
+UID:5e77d827-d693-449c-8e30-f11885d466cd@5e77.org
+URL:https://www.themoviedb.org/movie/1554353/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271007
 SUMMARY:🎥 High in the Clouds
-UID:cf0c0739-0e15-46c6-9151-26e72cd899db@cf0c.org
+UID:7ca53fb1-696c-40c6-a3f3-4538fd2a886c@7ca5.org
 URL:https://www.themoviedb.org/movie/656618/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+SUMMARY:🎥 Gatto
+UID:c994c140-1e8e-4e70-addb-03f9a58a788b@c994.org
+URL:https://www.themoviedb.org/movie/1497464/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 Bruna Surfistinha 2
+UID:0961e066-a07f-4864-ad16-d65651d6cb01@0961.org
+URL:https://www.themoviedb.org/movie/1323717/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270819
+SUMMARY:🎥 Groove Tails
+UID:7f107a76-6cf0-4dc0-973a-819e09e345ef@7f10.org
+URL:https://www.themoviedb.org/movie/1360785/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270202
+SUMMARY:🎥 INANE FECIT
+UID:80793068-6e03-46c2-901d-447f9b71fbd4@8079.org
+URL:https://www.themoviedb.org/movie/1725017/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270101
+SUMMARY:🎥 Homens mortos não contam histórias
+UID:35e11fb5-ab50-47ce-a5c0-a1f14a312642@35e1.org
+URL:https://www.themoviedb.org/movie/1470173/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270527
+SUMMARY:🎥 O Homem Mais Solitário da Cidade
+UID:852a2b0a-8037-4014-a243-cd9e6dd331db@852a.org
+URL:https://www.themoviedb.org/movie/1426957/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270506
+SUMMARY:🎥 A Ressurreição de Cristo: Parte I
+UID:5465d74e-0608-44bb-9509-18c294ed5b0f@5465.org
+URL:https://www.themoviedb.org/movie/532652/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270128
+SUMMARY:🎥 Witch on the Holy Night - O Filme
+UID:06e7b3a5-5bd1-4ef6-a03a-0148c844f3b6@06e7.org
+URL:https://www.themoviedb.org/movie/920167/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270930
+SUMMARY:🎥 The Shepherd
+UID:a8d3c6bd-2ca4-4664-a9e2-1092a382e873@a8d3.org
+URL:https://www.themoviedb.org/movie/1477203/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🎥 Minha Vida com Shurastey
+UID:76a7f180-c711-4646-9921-f1f85b8f14da@76a7.org
+URL:https://www.themoviedb.org/movie/1433164/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 K-Pop: O Debut
+UID:f0eb966b-15b3-4cd7-891f-7f1cb1d050fb@f0eb.org
+URL:https://www.themoviedb.org/movie/1517333/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271031
+SUMMARY:🎥 Durma Bem
+UID:2a900090-6a2a-4e26-b5b1-7f2697011393@2a90.org
+URL:https://www.themoviedb.org/movie/1813632/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
@@ -249,58 +237,34 @@ UID:1e54faad-cbea-41d6-be21-e6668a527702@1e54.org
 URL:https://www.imdb.com/title/tt11662534/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 Next Life
-UID:e6959c20-893d-46ac-8e7d-ab3238a1ff5f@e695.org
-URL:https://www.themoviedb.org/movie/1387778/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261126
 SUMMARY:🎥 Focker-in-Law
 UID:840069ff-8cc3-4016-a836-c0a9caf3ceef@8400.org
 URL:https://www.imdb.com/title/tt34966140/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:19801227
-SUMMARY:🎥 O Império do Desejo
-UID:b41129c2-8d72-4fbe-b1d0-f7decbc940ed@b411.org
-URL:https://www.themoviedb.org/movie/163252/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270408
-SUMMARY:🎥 Cloud Girl
-UID:d063e5c4-852c-4ea5-97e0-9d6c339b30f3@d063.org
-URL:https://www.themoviedb.org/movie/1151265/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270527
-SUMMARY:🎥 O Homem Mais Solitário da Cidade
-UID:b2f2e5e6-90c0-4ceb-a821-5a95f621197b@b2f2.org
-URL:https://www.themoviedb.org/movie/1426957/
+SUMMARY:🎥 Twisted
+UID:ba0846f2-d527-4c38-acd8-57b854de1722@ba08.org
+URL:https://www.themoviedb.org/movie/1218062/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271125
-SUMMARY:🎥 Frozen III
-UID:37284417-e1c8-4bed-944e-33f3e7802406@3728.org
-URL:https://www.themoviedb.org/movie/1024604/
+DTSTART;VALUE=DATE:20270506
+SUMMARY:🎥 A Lenda de Zelda
+UID:91120d1a-8738-45bb-9fd1-e6d4b8d851ba@9112.org
+URL:https://www.themoviedb.org/movie/1177369/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270318
-SUMMARY:🎥 O Rouxinol
-UID:03949991-1603-4237-8616-10c3ff963f6d@0394.org
-URL:https://www.themoviedb.org/movie/458896/
+DTSTART;VALUE=DATE:20270610
+SUMMARY:🎥 Como Treinar o Seu Dragão 2
+UID:b0082415-225b-4b6b-a71e-15965b465d86@b008.org
+URL:https://www.themoviedb.org/movie/1458319/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270923
-SUMMARY:🎥 Blasphemous
-UID:345700aa-75d1-443d-b4a6-d9716a8e88d0@3457.org
-URL:https://www.themoviedb.org/movie/1629795/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270708
-SUMMARY:🎥 Emmanuel
-UID:9f73a37f-6dee-4261-8148-6c745968cb21@9f73.org
-URL:https://www.themoviedb.org/movie/1563310/
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 Next Life
+UID:a080ad3e-1b6c-4226-8a78-6d713d4ee768@a080.org
+URL:https://www.themoviedb.org/movie/1387778/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
@@ -309,10 +273,16 @@ UID:b1053c5e-9fc2-4511-aaab-0f56101eb776@b105.org
 URL:https://www.imdb.com/title/tt38980819/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270401
-SUMMARY:🎥 27 ans et demi
-UID:6dbab481-2b9d-4345-babd-1f8dcc4cf290@6dba.org
-URL:https://www.themoviedb.org/movie/1256192/
+DTSTART;VALUE=DATE:20271105
+SUMMARY:🎥 Charlie vs. a Fábrica de Chocolate
+UID:6030e8a6-a11b-4605-ad8e-0adaa90480f2@6030.org
+URL:https://www.themoviedb.org/movie/1673868/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 Artificial
+UID:c2613451-2944-4c19-8715-177975258629@c261.org
+URL:https://www.themoviedb.org/movie/1492198/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261120
@@ -321,70 +291,58 @@ UID:e4d20ad7-6f8c-4d3d-bc2f-75323d1a6fd2@e4d2.org
 URL:https://www.imdb.com/title/tt43586637/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎥 Jumanji: Mundo Real
-UID:c19b2e6a-42ae-4773-8e32-85e6f80ffbbe@c19b.org
-URL:https://www.themoviedb.org/movie/1260649/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-SUMMARY:🎥 Homens mortos não contam histórias
-UID:31641cda-668b-4f10-bffa-59f31877fdc7@3164.org
-URL:https://www.themoviedb.org/movie/1470173/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎥 A Margem do Rio
-UID:c25b57a1-08ff-4012-b512-70d01e2703bc@c25b.org
-URL:https://www.themoviedb.org/movie/1405205/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271007
-SUMMARY:🎥 O Que é Demais Nunca é o Bastante
-UID:4be56e4d-c50d-4f85-8e8f-eeef095bf70d@4be5.org
-URL:https://www.themoviedb.org/movie/1727511/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270304
-SUMMARY:🎥 Se Não Eu\, Quem Vai Fazer Você Feliz?
-UID:1aba9d7d-03ba-47de-96cd-076f04624671@1aba.org
-URL:https://www.themoviedb.org/movie/1493762/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270805
-SUMMARY:🎥 Snoop
-UID:eacb2ec1-748a-4f20-a46d-f74ac67f6955@eacb.org
-URL:https://www.themoviedb.org/movie/1477483/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-SUMMARY:🎥 Suspect: The Road Rage Killer
-UID:8e040a03-13b1-4de9-be42-d69a8331c95b@8e04.org
-URL:https://www.themoviedb.org/movie/1770999/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270218
-SUMMARY:🎥 O Último Rastro
-UID:fe582fcb-acbc-43a2-9b06-d7a8f8e16a61@fe58.org
-URL:https://www.themoviedb.org/movie/1425472/
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 A Vingança da Chorona
+UID:35dcb9c6-7e7b-4f52-a3bf-aecfeb298568@35dc.org
+URL:https://www.themoviedb.org/movie/1533611/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
 SUMMARY:🎥 Oceânico
-UID:f89ef7f0-cbb3-45d1-aa3f-fbb937799f89@f89e.org
+UID:c236008f-afe9-46b6-88d9-c8501c8c49b4@c236.org
 URL:https://www.themoviedb.org/movie/1216052/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270304
-SUMMARY:🎥 Picaretas Não Vão Pro Céu
-UID:3ee13986-a199-4a1e-9d62-80239e729d43@3ee1.org
-URL:https://www.themoviedb.org/movie/1392164/
+DTSTART;VALUE=DATE:20270408
+SUMMARY:🎥 Funk
+UID:13b7178c-05ae-4a71-93d5-a58c9882f5f0@13b7.org
+URL:https://www.themoviedb.org/movie/1289485/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:19680101
-SUMMARY:🎥 Esta Rua Tão Augusta
-UID:e70ccc05-b738-48a6-a5de-f79b12662677@e70c.org
-URL:https://www.themoviedb.org/movie/163076/
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🎥 Beekeeper 2: Sem Perdão
+UID:745e238c-14e0-4350-95ff-9010fbb03a62@745e.org
+URL:https://www.themoviedb.org/movie/1440769/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261223
+SUMMARY:🎥 MARTA
+UID:998d6a99-95fb-4f3c-9887-f3fe1ac18fb5@998d.org
+URL:https://www.themoviedb.org/movie/1881058/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 CoComelon: O Filme
+UID:45af5660-6ba9-44f0-8211-432777f07355@45af.org
+URL:https://www.themoviedb.org/movie/1480503/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271007
+SUMMARY:🎥 O Que é Demais Nunca é o Bastante
+UID:8addb1b5-5702-46b8-9896-a2b8ba966341@8add.org
+URL:https://www.themoviedb.org/movie/1727511/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271021
+SUMMARY:🎥 Objetos Perdidos
+UID:a2549507-6ed8-4594-9b0d-c7b7f2cfa1ad@a254.org
+URL:https://www.themoviedb.org/movie/1747597/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270128
+SUMMARY:🎥 Alice Júnior: Férias de Verão
+UID:d709821f-a6a2-4e53-b79b-6ffb31c51ab6@d709.org
+URL:https://www.themoviedb.org/movie/1200804/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261217
@@ -393,10 +351,10 @@ UID:03c74460-de6f-475a-a5b9-c26bc59c8b06@03c7.org
 URL:https://www.imdb.com/title/tt32557122/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-SUMMARY:🎥 Violent Night 2
-UID:d936b2ff-7e9c-4eb7-afae-4f1a621abfba@d936.org
-URL:https://www.imdb.com/title/tt32432428/
+DTSTART;VALUE=DATE:20270318
+SUMMARY:🎥 Deixar a Vida Me Levar
+UID:6edf6789-74f2-44e7-9013-52ea3eb94ef5@6edf.org
+URL:https://www.themoviedb.org/movie/1688072/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
@@ -405,94 +363,70 @@ UID:fe86d1ff-eae5-40d9-b38d-03e371b42926@fe86.org
 URL:https://www.imdb.com/title/tt35638092/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270204
-SUMMARY:🎥 Na Terra de Arto
-UID:902023e8-0e4a-4136-9926-6e1047bc6f15@9020.org
-URL:https://www.themoviedb.org/movie/1308910/
+DTSTART;VALUE=DATE:20261204
+SUMMARY:🎥 Violent Night 2
+UID:d936b2ff-7e9c-4eb7-afae-4f1a621abfba@d936.org
+URL:https://www.imdb.com/title/tt32432428/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:19861015
-SUMMARY:🎥 Filme Demência
-UID:9ee67eac-026f-4a6c-82c4-08114cea1f65@9ee6.org
-URL:https://www.themoviedb.org/movie/167468/
+DTSTART;VALUE=DATE:20270902
+SUMMARY:🎥 O Condomínio
+UID:120db35b-beec-4a50-a5be-815fa2ed1ac6@120d.org
+URL:https://www.themoviedb.org/movie/1617084/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270624
-SUMMARY:🎥 Sem título Onze Homens e Um Segredo prequela
-UID:52b44765-1796-4bfe-947e-a7e2555c425b@52b4.org
-URL:https://www.themoviedb.org/movie/1221973/
+DTSTART;VALUE=DATE:20261218
+SUMMARY:🎥 Numa Tarde como Essa
+UID:7ca24e34-c5eb-42d5-b3d7-3dc732868ee5@7ca2.org
+URL:https://www.themoviedb.org/movie/1847658/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20071124
-SUMMARY:🎥 Falsa Loura
-UID:f15fc7d3-ff13-4de6-8a86-16177d0389a6@f15f.org
-URL:https://www.themoviedb.org/movie/169497/
+DTSTART;VALUE=DATE:20270422
+SUMMARY:🎥 S.O.S. Novo Louco no Espaço
+UID:6cac95a2-79d6-4135-9bee-f36c1c77d94b@6cac.org
+URL:https://www.themoviedb.org/movie/1306322/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270819
-SUMMARY:🎥 Get Lite
-UID:c8341bf4-c48d-49c6-815d-f8f8e3454179@c834.org
-URL:https://www.themoviedb.org/movie/1263022/
+DTSTART;VALUE=DATE:20271118
+SUMMARY:🎥 Untitled Daniels Event Film
+UID:0309f535-f7c0-470d-ad3c-25bb14566142@0309.org
+URL:https://www.themoviedb.org/movie/1651461/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-SUMMARY:🎥 Marama: A Herança do Mal
-UID:85fcae34-6ca2-42a1-ba17-7789ec1e1b19@85fc.org
-URL:https://www.themoviedb.org/movie/1364953/
+DTSTART;VALUE=DATE:20270128
+SUMMARY:🎥 O Senhor das Armas 2
+UID:bec4b5e6-2271-4b19-8a50-3eed643490f4@bec4.org
+URL:https://www.themoviedb.org/movie/1124006/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-SUMMARY:🎥 Duna: Parte Três
-UID:606ce3b5-c185-43e5-a9c4-f975bd71af1a@606c.org
-URL:https://www.themoviedb.org/movie/1170608/
+DTSTART;VALUE=DATE:20271209
+SUMMARY:🎥 Anjos da Lei 3
+UID:591697b0-4cd4-425f-a269-ce9573f82b37@5916.org
+URL:https://www.themoviedb.org/movie/1712303/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270325
-SUMMARY:🎥 Sede de Sangue
-UID:63c77560-b36a-4fc8-a0eb-3a18b3f79da1@63c7.org
-URL:https://www.themoviedb.org/movie/1266643/
+DTSTART;VALUE=DATE:20270708
+SUMMARY:🎥 Emmanuel
+UID:3f46f522-53bc-4fdf-b26b-4d04e9d7fdf7@3f46.org
+URL:https://www.themoviedb.org/movie/1563310/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎥 Rainha ao Mar
-UID:523b89bc-304c-4927-a692-9451b0fb50a2@523b.org
-URL:https://www.themoviedb.org/movie/1021848/
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 Um Homem Perdido
+UID:c352a73f-f594-4c16-ab35-199a7de92277@c352.org
+URL:https://www.themoviedb.org/movie/1530193/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271021
-SUMMARY:🎥 MC Estrela
-UID:a2f9182b-e9a3-4de8-bacb-149e53bec7fd@a2f9.org
-URL:https://www.themoviedb.org/movie/1602988/
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🎥 Ykamiabas
+UID:b211fb9a-f725-4758-9eb7-21fa920024c4@b211.org
+URL:https://www.themoviedb.org/movie/1798438/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270204
-SUMMARY:🎥 Fjord
-UID:de85acad-fd4a-47cb-afe6-b65f918127ec@de85.org
-URL:https://www.themoviedb.org/movie/1401459/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270506
-SUMMARY:🎥 A Ressurreição de Cristo: Parte I
-UID:7534db94-09a4-4c42-aed8-35536a73fb17@7534.org
-URL:https://www.themoviedb.org/movie/532652/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270325
-SUMMARY:🎥 劇場版 薬屋のひとりごと 亡妃の秘宝
-UID:90a6a7a6-a0ef-4e79-bb6a-39778455b267@90a6.org
-URL:https://www.themoviedb.org/movie/1566920/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270408
-SUMMARY:🎥 Pânico Calculado
-UID:70ea2df6-c4cc-4be2-ac04-a3ff4f3eeb25@70ea.org
-URL:https://www.themoviedb.org/movie/1397972/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271014
-SUMMARY:🎥 The Mummy: Book of the Dead
-UID:9f6e1241-769c-401f-9762-9bba999c68a0@9f6e.org
-URL:https://www.themoviedb.org/movie/1574840/
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🎥 Asterix: O Reino da Nubia
+UID:8cdd1628-b699-4acb-95b4-ffc02817f6b7@8cdd.org
+URL:https://www.themoviedb.org/movie/1084728/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
@@ -501,28 +435,34 @@ UID:fd4e9664-fb7e-44b5-9808-1cbbbb26cfc9@fd4e.org
 URL:https://www.imdb.com/title/tt36408401/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20031218
-SUMMARY:🎥 Garotas do ABC
-UID:98641e73-143d-4773-a19d-61634fcbf554@9864.org
-URL:https://www.themoviedb.org/movie/77707/
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🎥 Victor\, como Hugo
+UID:2c81a828-efe3-4bb7-b8bd-09acacc301b5@2c81.org
+URL:https://www.themoviedb.org/movie/1454680/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270331
+SUMMARY:🎥 o nó entre nossos dedos
+UID:f9c1bf0c-a09a-4368-812c-890f7a9b94e6@f9c1.org
+URL:https://www.themoviedb.org/movie/1679216/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 Hershey
+UID:734e334b-cc1e-467c-8973-e6434977bdb8@734e.org
+URL:https://www.themoviedb.org/movie/1461490/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270408
+SUMMARY:🎥 Boys for Life
+UID:f13e9284-f996-4ac6-972e-7d89112a79e7@f13e.org
+URL:https://www.themoviedb.org/movie/1731801/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 K-Pop: O Debut
-UID:357934f8-d7e5-40aa-b58e-9245b9eff90d@3579.org
-URL:https://www.themoviedb.org/movie/1517333/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261218
-SUMMARY:🎥 Numa Tarde como Essa
-UID:921c2dbd-4afb-4ce4-a4d9-a85204dfba7a@921c.org
-URL:https://www.themoviedb.org/movie/1847658/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270902
-SUMMARY:🎥 O Condomínio
-UID:306456c6-3939-4ef8-81c1-5cf0fa8e2380@3064.org
-URL:https://www.themoviedb.org/movie/1617084/
+SUMMARY:🎥 9 Templos para o Céu
+UID:3b9d385e-78be-4708-944b-0fb1b9392589@3b9d.org
+URL:https://www.themoviedb.org/movie/1046304/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
@@ -531,58 +471,16 @@ UID:47540e54-927d-4868-8390-e3e1dea8cdb6@4754.org
 URL:https://www.imdb.com/title/tt17055444/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270210
-SUMMARY:🎥 O Som da Sua Voz
-UID:a5e712c4-1049-4f0c-b729-f4b02b660dca@a5e7.org
-URL:https://www.themoviedb.org/movie/1689644/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270930
-SUMMARY:🎥 Transformista: A Vida e Morte de Erick Barreto
-UID:5b9bcd42-a8e0-4db8-8fb4-ef9c9ee98ad9@5b9b.org
-URL:https://www.themoviedb.org/movie/1764663/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271007
-SUMMARY:🎥 A Noite dos Nerds Vivos
-UID:71b66aa1-21d9-45b7-91e0-c9bb197183d9@71b6.org
-URL:https://www.themoviedb.org/movie/1858329/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-SUMMARY:🎥 Cinco Júlias
-UID:197dfddc-da6a-4843-8831-394779ff2173@197d.org
-URL:https://www.themoviedb.org/movie/1324893/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-SUMMARY:🎥 Elsinore
-UID:c897ef02-20ae-454f-b479-6e84deedb72b@c897.org
-URL:https://www.themoviedb.org/movie/1599230/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Asterix: O Reino da Nubia
-UID:ba9c5ab6-7f38-41a5-8a8a-b0638743d152@ba9c.org
-URL:https://www.themoviedb.org/movie/1084728/
+SUMMARY:🎥 Lobis-Homem
+UID:536721cd-9cff-4011-88e9-195368cd47c9@5367.org
+URL:https://www.themoviedb.org/movie/1421903/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271104
-SUMMARY:🎥 Margie Claus
-UID:87f79eb2-3645-4e79-a8cf-67a09235ba2d@87f7.org
-URL:https://www.themoviedb.org/movie/1290568/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-SUMMARY:🎥 HOPE - 希望
-UID:b0b9c942-3848-47fd-9a60-c6aad4cea995@b0b9.org
-URL:https://www.themoviedb.org/movie/1758819/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-SUMMARY:🎥 A Morte Não Se Farta
-UID:f78b8f1a-2458-452e-ac61-76ecf573eff4@f78b.org
-URL:https://www.themoviedb.org/movie/1280623/
+DTSTART;VALUE=DATE:20270812
+SUMMARY:🎥 As Tartarugas Ninja: Caos Mutante 2
+UID:8bc7c733-0307-47c4-85ae-eac0c06192a2@8bc7.org
+URL:https://www.themoviedb.org/movie/1156621/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
@@ -591,28 +489,10 @@ UID:c701aa67-9d5f-43fe-807b-52179750905b@c701.org
 URL:https://www.imdb.com/title/tt39382862/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 Itllu Arjuna
-UID:49f1da9b-bbf6-4fa0-b15e-44c05977109a@49f1.org
-URL:https://www.imdb.com/title/tt39131708/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270527
-SUMMARY:🎥 Star Wars: Starfighter
-UID:88de0f14-8c69-4bfe-bed7-7060363365fd@88de.org
-URL:https://www.themoviedb.org/movie/1417668/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-SUMMARY:🎥 Kúma
-UID:531c6404-ae09-4816-866a-b7e6e83d7b33@531c.org
-URL:https://www.themoviedb.org/movie/1861806/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270520
-SUMMARY:🎥 Guido
-UID:5ec8c208-9dd0-4d85-bd89-3666895a489b@5ec8.org
-URL:https://www.themoviedb.org/movie/1617050/
+DTSTART;VALUE=DATE:20270415
+SUMMARY:🎥 Por um Fio
+UID:9339ce6e-e267-42f3-a078-2d7d6ca96327@9339.org
+URL:https://www.themoviedb.org/movie/1255497/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261203
@@ -621,16 +501,10 @@ UID:5798b665-25f6-4577-ad1f-875292246c86@5798.org
 URL:https://www.imdb.com/title/tt34491649/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271118
-SUMMARY:🎥 Untitled Daniels Event Film
-UID:9b8648ea-166b-436f-ad03-d09361f41d70@9b86.org
-URL:https://www.themoviedb.org/movie/1651461/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270610
-SUMMARY:🎥 Possession
-UID:6f6a8349-1c65-46bf-ad53-616bcb7472b0@6f6a.org
-URL:https://www.themoviedb.org/movie/1303855/
+DTSTART;VALUE=DATE:20261104
+SUMMARY:🎥 O Sentido da Vida
+UID:075f44f1-43e3-4c60-a7aa-c91a4f35fab1@075f.org
+URL:https://www.themoviedb.org/movie/1476614/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261202
@@ -639,58 +513,64 @@ UID:3f3b8d03-02ed-480a-83a1-a694c7b6e155@3f3b.org
 URL:https://www.imdb.com/title/tt18163224/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 God with Us
-UID:948f85f9-7002-427b-9e82-c7a97615db43@948f.org
-URL:https://www.imdb.com/title/tt38060517/
+DTSTART;VALUE=DATE:20270101
+SUMMARY:🎥 Mão Humana Diz Olá
+UID:e6a426c8-9ff6-4a50-8bab-afb8d82ec1a5@e6a4.org
+URL:https://www.themoviedb.org/movie/1861086/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:19790101
-SUMMARY:🎥 Sangue Corsário
-UID:b04434cf-bfd1-44b0-a948-0ad6208d7067@b044.org
-URL:https://www.themoviedb.org/movie/389992/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-SUMMARY:🎥 Malu Tatu
-UID:670508a5-ec65-4f9c-be02-b380fc87c26f@6705.org
-URL:https://www.themoviedb.org/movie/1817963/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-SUMMARY:🎥 Filhos de Sangue e Osso
-UID:dc9fc1eb-149b-4c21-a32e-39ee8db614c4@dc9f.org
-URL:https://www.themoviedb.org/movie/621304/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270429
-SUMMARY:🎥 O Cobrador de Fraque
-UID:ded43b8c-09f4-4428-8033-00bbb01bb963@ded4.org
-URL:https://www.themoviedb.org/movie/1436369/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270128
-SUMMARY:🎥 A Grande Estreia
-UID:ae49d3d2-5aea-4d76-92ab-008191a88492@ae49.org
-URL:https://www.themoviedb.org/movie/1391239/
+DTSTART;VALUE=DATE:20270422
+SUMMARY:🎥 O Último Dia
+UID:4b5e207a-208c-4805-8813-aab4e618f8ab@4b5e.org
+URL:https://www.themoviedb.org/movie/1360385/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270204
-SUMMARY:🎥 What Happened to Doris?
-UID:c739c35f-260f-4f42-8b64-9293e4970073@c739.org
+SUMMARY:🎥 A Entidade
+UID:d189dd37-6796-4e27-bf36-c2e2e70872f1@d189.org
 URL:https://www.themoviedb.org/movie/1433027/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Torniquete
-UID:adc8e951-e689-4409-81c1-c42478c62f48@adc8.org
-URL:https://www.themoviedb.org/movie/1477152/
+DTSTART;VALUE=DATE:20270819
+SUMMARY:🎥 Get Lite
+UID:44d7ac55-d8a4-45b7-8ab7-ebe3398b80cd@44d7.org
+URL:https://www.themoviedb.org/movie/1263022/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261112
-SUMMARY:🎥 Ebenezer
-UID:a19c35a4-c32f-4115-bc9f-8b7fbaf2d69b@a19c.org
-URL:https://www.imdb.com/title/tt38773219/
+DTSTART;VALUE=DATE:20270415
+SUMMARY:🎥 Monitor
+UID:a773dc07-9f6e-47a1-8695-d83c064dc040@a773.org
+URL:https://www.themoviedb.org/movie/1381087/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270826
+SUMMARY:🎥 Os Corretores
+UID:c2977a42-4baf-4df2-81ae-9563fa5400f0@c297.org
+URL:https://www.themoviedb.org/movie/1489221/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271028
+SUMMARY:🎥 Sleepover
+UID:2bcc2e09-7b3e-4977-ac8c-59b811591f1f@2bcc.org
+URL:https://www.themoviedb.org/movie/1755624/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🎥 Tigre de Papel
+UID:932c03d5-d53a-46d3-aa18-285890f08cba@932c.org
+URL:https://www.themoviedb.org/movie/1381273/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 Bunker
+UID:c8fbdd81-e03e-4fc0-9de2-ed966fb9bbf1@c8fb.org
+URL:https://www.themoviedb.org/movie/1473784/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270506
+SUMMARY:🎥 Leitura de Verão
+UID:e74cc8ab-5293-4685-bdb9-2856249bb2f0@e74c.org
+URL:https://www.themoviedb.org/movie/1109469/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
@@ -699,28 +579,10 @@ UID:145546e9-0899-4592-8db3-05a695477e5d@1455.org
 URL:https://www.imdb.com/title/tt31378509/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Hershey
-UID:3c76ad25-8545-4260-bf3a-1d90cbf0b1fd@3c76.org
-URL:https://www.themoviedb.org/movie/1461490/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270422
-SUMMARY:🎥 S.O.S. Novo Louco no Espaço
-UID:9ad94ccd-c467-4cae-920a-030845487a92@9ad9.org
-URL:https://www.themoviedb.org/movie/1306322/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270729
-SUMMARY:🎥 The Comebacker
-UID:22d963e7-b51b-406d-a8ae-e4a4b89b1350@22d9.org
-URL:https://www.themoviedb.org/movie/1658611/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-SUMMARY:🎥 Simão do Deserto
-UID:f697e5fa-1473-451d-8e4b-ac7cf8483ec1@f697.org
-URL:https://www.themoviedb.org/movie/36265/
+DTSTART;VALUE=DATE:20270624
+SUMMARY:🎥 Sem título Onze Homens e Um Segredo prequela
+UID:79456796-8356-44e9-9444-a9384730a462@7945.org
+URL:https://www.themoviedb.org/movie/1221973/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261225
@@ -729,82 +591,34 @@ UID:88ff5d1f-41d0-4b8a-acd4-45efaf693cf2@88ff.org
 URL:https://www.imdb.com/title/tt39822622/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 The Revenge of La Llorona
-UID:eec9ace5-8cef-44e1-bb6a-2f70665aa0bf@eec9.org
-URL:https://www.themoviedb.org/movie/1533611/
+DTSTART;VALUE=DATE:20270101
+SUMMARY:🎥 Angry Birds 3: O Filme
+UID:2d99afa7-3959-46cf-9c5f-6f71882ea355@2d99.org
+URL:https://www.themoviedb.org/movie/1300926/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-SUMMARY:🎥 Beekeeper 2: Sem Perdão
-UID:031194b5-7ea0-4dce-aa9b-ae4cb80bf8bf@0311.org
-URL:https://www.themoviedb.org/movie/1440769/
+DTSTART;VALUE=DATE:20270311
+SUMMARY:🎥 Amor Fora do Mapa
+UID:3774592e-dd3a-4065-bb9c-91de1f9a7371@3774.org
+URL:https://www.themoviedb.org/movie/1125822/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270408
-SUMMARY:🎥 Boys for Life
-UID:8c074bc0-47c2-4b86-87a2-d3157db8a73f@8c07.org
-URL:https://www.themoviedb.org/movie/1731801/
+DTSTART;VALUE=DATE:20270415
+SUMMARY:🎥 Cartas para Deus
+UID:4fd31d44-b724-4ec3-ae86-59c9702b9c07@4fd3.org
+URL:https://www.themoviedb.org/movie/1339423/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270128
-SUMMARY:🎥 Tom Jobim: Este Seu Olhar
-UID:93c35682-3739-44b8-9cc6-62679b369ec4@93c3.org
-URL:https://www.themoviedb.org/movie/1747198/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270131
-SUMMARY:🎥 Não Faltam Parafusos
-UID:9f143fcd-0f3f-4bde-96aa-4e6a3c0b4dfd@9f14.org
-URL:https://www.themoviedb.org/movie/1668360/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-SUMMARY:🎥 3xHelô
-UID:325aad11-7fe4-4b0c-b201-98bc05a804bc@325a.org
-URL:https://www.themoviedb.org/movie/1443069/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270331
-SUMMARY:🎥 o nó entre nossos dedos
-UID:7cdbe850-afd7-4ea4-b894-d5f022ee39db@7cdb.org
-URL:https://www.themoviedb.org/movie/1679216/
+DTSTART;VALUE=DATE:20270805
+SUMMARY:🎥 Snoop
+UID:9ab93f17-0be4-4b8f-bd82-54b927ccf148@9ab9.org
+URL:https://www.themoviedb.org/movie/1477483/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270218
-SUMMARY:🎥 A Sua Frente
-UID:f42989fe-d2c9-495b-ad42-2cc464381172@f429.org
-URL:https://www.themoviedb.org/movie/1643909/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-SUMMARY:🎥 Hoje Me Sobram Palavras
-UID:061858d1-7661-45e5-a339-61514fed9e83@0618.org
-URL:https://www.themoviedb.org/movie/1858173/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-SUMMARY:🎥 Vingadores: Doutor Destino
-UID:ee7c37c6-857c-490b-a7ae-4767db078dd4@ee7c.org
-URL:https://www.themoviedb.org/movie/1003596/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 Gondhal
-UID:607de8a8-f5d3-48f1-bc18-672088008653@607d.org
-URL:https://www.imdb.com/title/tt38651971/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270506
-SUMMARY:🎥 Leitura de Verão
-UID:86feefec-3cdd-43d1-9049-375493d961ee@86fe.org
-URL:https://www.themoviedb.org/movie/1109469/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 Being Heumann
-UID:b8ecbf9f-a947-43da-bf35-c923fc896ff4@b8ec.org
-URL:https://www.imdb.com/title/tt15095848/
+SUMMARY:🎥 The Comeback King
+UID:68d61a94-9f44-40b6-9dc0-46aed57564f9@68d6.org
+URL:https://www.themoviedb.org/movie/1466228/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261126
@@ -813,64 +627,124 @@ UID:01906fe9-1ba1-4aac-931f-c84e6d1a0f7d@0190.org
 URL:https://www.imdb.com/title/tt38077943/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271031
-SUMMARY:🎥 Durma Bem
-UID:e995a3c4-7966-4302-8001-e176614eb3b9@e995.org
-URL:https://www.themoviedb.org/movie/1813632/
+DTSTART;VALUE=DATE:20270304
+SUMMARY:🎥 Picaretas Não Vão Pro Céu
+UID:5afb0bb3-971d-4e4e-a976-6d2ae82bb4c4@5afb.org
+URL:https://www.themoviedb.org/movie/1392164/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271028
-SUMMARY:🎥 Sleepover
-UID:575f02ef-ac8f-408d-a39a-61acfdb769aa@575f.org
-URL:https://www.themoviedb.org/movie/1755624/
+DTSTART;VALUE=DATE:20271104
+SUMMARY:🎥 Capitão Adriano
+UID:cac158e0-6bc0-479b-8694-6deb176d2c63@cac1.org
+URL:https://www.themoviedb.org/movie/1762811/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Rolling Loud: Um Festival de Problemas
-UID:58554be5-ce39-4d22-94d9-9a0665a59e27@5855.org
-URL:https://www.themoviedb.org/movie/1336166/
+DTSTART;VALUE=DATE:19610307
+SUMMARY:🎥 Acossado
+UID:f55517ec-af81-4702-b207-8ef8cc1c1581@f555.org
+URL:https://www.themoviedb.org/movie/269/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271118
+SUMMARY:🎥 Please
+UID:f972ad38-a7e6-4d76-b89f-6de3ee51f150@f972.org
+URL:https://www.themoviedb.org/movie/1616347/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270520
+SUMMARY:🎥 Guido
+UID:fe9800ea-de0a-49de-81ce-9ce605297bbc@fe98.org
+URL:https://www.themoviedb.org/movie/1617050/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270506
+SUMMARY:🎥 Anything but Ghosts
+UID:16cfbefb-8334-4e74-8b77-28374ff0b1be@16cf.org
+URL:https://www.themoviedb.org/movie/1540936/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270805
+SUMMARY:🎥 Bluey: O Filme
+UID:0867d366-3ad2-496c-8e38-f398b64122bd@0867.org
+URL:https://www.themoviedb.org/movie/1403836/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+SUMMARY:🎥 Cinco Júlias
+UID:c4f3c6d4-8f43-467a-8d6c-f659657213ac@c4f3.org
+URL:https://www.themoviedb.org/movie/1324893/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271015
+SUMMARY:🎥 Supermax
+UID:8f4baf4f-3165-4103-a8d5-93d59cc98715@8f4b.org
+URL:https://www.themoviedb.org/movie/1489678/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270325
+SUMMARY:🎥 Sede de Sangue
+UID:fbcdfd6d-5052-4089-b7e1-0599c7abb827@fbcd.org
+URL:https://www.themoviedb.org/movie/1266643/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270408
+SUMMARY:🎥 Marta
+UID:abeb4254-e737-40c7-acc5-7b9f9577859d@abeb.org
+URL:https://www.themoviedb.org/movie/1624964/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270101
+SUMMARY:🎥 Vinho Seco
+UID:b5543333-90ac-4a1b-80d1-ecc99c857e47@b554.org
+URL:https://www.themoviedb.org/movie/1839262/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270210
+SUMMARY:🎥 O Som da Sua Voz
+UID:b79d7ef7-6bc2-4971-847b-efc374268727@b79d.org
+URL:https://www.themoviedb.org/movie/1689644/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270408
 SUMMARY:🎥 Estranho Amor
-UID:ca426bcc-f4b1-4bb2-a4a3-1e5b2ad6e336@ca42.org
+UID:4077a55d-3264-471a-90d1-5eead9aa1d54@4077.org
 URL:https://www.themoviedb.org/movie/1361883/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270415
-SUMMARY:🎥 Por um Fio
-UID:961dbee7-ddfe-44ed-b724-2bcf95887121@961d.org
-URL:https://www.themoviedb.org/movie/1255497/
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🎥 A Margem do Rio
+UID:fd19edb1-4721-4e50-8e3c-3062517bbd63@fd19.org
+URL:https://www.themoviedb.org/movie/1405205/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261111
-SUMMARY:🎥 Ghost Soldier
-UID:0de5cd2d-bbde-4c4b-b853-866a6bcc9e8d@0de5.org
-URL:https://www.imdb.com/title/tt38686316/
+DTSTART;VALUE=DATE:20270610
+SUMMARY:🎥 Possession
+UID:e881ffb9-1c64-4cb5-b93e-6b0bcaf6980e@e881.org
+URL:https://www.themoviedb.org/movie/1303855/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270116
-SUMMARY:🎥 Eu\, a Kombi e a Garotinha que Encontrei no Meio do Caminho
-UID:0d4dd6a6-51f7-4f86-a6f9-f73ff817297f@0d4d.org
-URL:https://www.themoviedb.org/movie/1684188/
+DTSTART;VALUE=DATE:20270211
+SUMMARY:🎥 Nárnia: O Sobrinho do Mago
+UID:bd5a9d12-8605-469e-bfcb-b372645f61c0@bd5a.org
+URL:https://www.themoviedb.org/movie/1147572/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271111
-SUMMARY:🎥 Tomorrow\, and Tomorrow\, and Tomorrow
-UID:9426e236-18d0-4c02-8433-d8978f80c3f5@9426.org
-URL:https://www.themoviedb.org/movie/1284510/
+DTSTART;VALUE=DATE:20270805
+SUMMARY:🎥 Tá Pago!
+UID:dd0c089c-1b61-4c91-a448-1377ac19da31@dd0c.org
+URL:https://www.themoviedb.org/movie/1434796/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270603
-SUMMARY:🎥 John Rambo
-UID:2d538c4b-bddb-4878-9b3b-6cac26200707@2d53.org
-URL:https://www.themoviedb.org/movie/1150369/
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🎥 Senhorita Moxy
+UID:22a43a72-86c6-437b-abce-f08ad38a3502@22a4.org
+URL:https://www.themoviedb.org/movie/587357/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270909
-SUMMARY:🎥 Moira
-UID:bc59f14c-1c92-4177-9cbe-27964094361f@bc59.org
-URL:https://www.themoviedb.org/movie/1609846/
+DTSTART;VALUE=DATE:20271007
+SUMMARY:🎥 Leandro & Leonardo: Não Aprendi Dizer Adeus
+UID:344ad3a8-7871-412a-afe4-3c0035141716@344a.org
+URL:https://www.themoviedb.org/movie/1727503/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
@@ -879,28 +753,52 @@ UID:8664718a-cbf1-4efe-bbb0-b891cab0e620@8664.org
 URL:https://www.imdb.com/title/tt36834996/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270722
-SUMMARY:🎥 Um Filme Minecraft: Ao Quadrado
-UID:f85fe65c-b0ce-4880-8400-5d3a98cf6517@f85f.org
-URL:https://www.themoviedb.org/movie/1461519/
+DTSTART;VALUE=DATE:20270930
+SUMMARY:🎥 Transformista: A Vida e Morte de Erick Barreto
+UID:57daea5b-de6c-45a1-a830-c780efa94867@57da.org
+URL:https://www.themoviedb.org/movie/1764663/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270812
-SUMMARY:🎥 Shiver
-UID:7de80a77-e3eb-457f-8ca9-95f9682952df@7de8.org
-URL:https://www.themoviedb.org/movie/1572400/
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🎥 Elsinore
+UID:3b6149c5-2ff1-499c-b58d-e06f1b0e6d1e@3b61.org
+URL:https://www.themoviedb.org/movie/1599230/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271015
-SUMMARY:🎥 Supermax
-UID:cbe93cc6-0804-4518-bc17-02e9b672bfec@cbe9.org
-URL:https://www.themoviedb.org/movie/1489678/
+DTSTART;VALUE=DATE:20270311
+SUMMARY:🎥 The Chosen: Crucificação
+UID:b10dd6fa-6174-4391-871e-086125230184@b10d.org
+URL:https://www.themoviedb.org/movie/1487395/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271118
-SUMMARY:🎥 Please
-UID:0ab7d43d-de9a-45df-9467-a1e7d1019dd3@0ab7.org
-URL:https://www.themoviedb.org/movie/1616347/
+DTSTART;VALUE=DATE:20270712
+SUMMARY:🎥 Dia de Decisão
+UID:45de4ff7-3806-4bd6-8446-11bcf621025b@45de.org
+URL:https://www.themoviedb.org/movie/1841325/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🎥 As Provadoras de Hitler
+UID:98918a43-bd85-49d9-9e71-9af7663190e6@9891.org
+URL:https://www.themoviedb.org/movie/1291712/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 Rolling Loud: Um Festival de Problemas
+UID:a937c0ff-eb03-491a-adea-964964aa1d52@a937.org
+URL:https://www.themoviedb.org/movie/1336166/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271007
+SUMMARY:🎥 A Noite dos Nerds Vivos
+UID:e4f1c04c-2ea3-4ea0-ae16-2fbbab0e6678@e4f1.org
+URL:https://www.themoviedb.org/movie/1858329/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:19991022
+SUMMARY:🎥 Dois Córregos - Verdades Submersas no Tempo
+UID:9ee29f0d-68d8-4144-aa2d-a699c5d2cd15@9ee2.org
+URL:https://www.themoviedb.org/movie/196023/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
@@ -909,22 +807,22 @@ UID:f5890b07-2b12-4250-a34f-8bf8143d7cbd@f589.org
 URL:https://www.imdb.com/title/tt21357150/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Nosso Lar 3: Vida Eterna
-UID:c4797e7f-43d5-4517-8cc3-7624c8c6b68e@c479.org
-URL:https://www.themoviedb.org/movie/1508855/
+DTSTART;VALUE=DATE:20270119
+SUMMARY:🎥 JLI JIS
+UID:62373e37-d00b-42f2-a99a-4c33a28c54e1@6237.org
+URL:https://www.themoviedb.org/movie/1719552/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270128
-SUMMARY:🎥 O Senhor das Armas 2
-UID:6e27463e-74c9-4221-bce5-3069e40cda26@6e27.org
-URL:https://www.themoviedb.org/movie/1124006/
+DTSTART;VALUE=DATE:20270617
+SUMMARY:🎥 Homem-Aranha: Além do Aranhaverso
+UID:f5ad4d8d-8888-4d4d-a143-be9bfc617f77@f5ad.org
+URL:https://www.themoviedb.org/movie/911916/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270218
-SUMMARY:🎥 Ykamiabas
-UID:7502bc5f-a35c-49d7-8675-a286704ea060@7502.org
-URL:https://www.themoviedb.org/movie/1798438/
+DTSTART;VALUE=DATE:20270812
+SUMMARY:🎥 Shiver
+UID:7374e6af-1e63-449b-9d0b-35aea004daeb@7374.org
+URL:https://www.themoviedb.org/movie/1572400/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
@@ -933,58 +831,94 @@ UID:14635821-54ce-46f4-9fc9-afa1195f479a@1463.org
 URL:https://www.imdb.com/title/tt37539458/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🎥 Marama: A Herança do Mal
+UID:2efe1ff1-32e6-4724-a947-696e88bbf2f9@2efe.org
+URL:https://www.themoviedb.org/movie/1364953/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270311
+SUMMARY:🎥 O Exorcista: Mártires
+UID:e8d2eb9e-d491-4e53-bddb-6897029380ee@e8d2.org
+URL:https://www.themoviedb.org/movie/1297467/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270812
 SUMMARY:🎥 Calendário do Amor
-UID:06fcff8e-2a3f-4892-9c01-32fe507631c5@06fc.org
+UID:4b214780-1348-48b9-b0b7-5539291f2c0b@4b21.org
 URL:https://www.themoviedb.org/movie/1556484/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270128
-SUMMARY:🎥 Witch on the Holy Night - O Filme
-UID:62492825-5be1-4405-a072-467a1d60fbf6@6249.org
-URL:https://www.themoviedb.org/movie/920167/
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🎥 Filhos de Sangue e Osso
+UID:ff23dc30-043c-468f-b5c4-588cd60486b2@ff23.org
+URL:https://www.themoviedb.org/movie/621304/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270513
-SUMMARY:🎥 O Legado de Mr. Catra
-UID:44379d1f-bb0d-46dc-9129-9dda5d85c5c5@4437.org
-URL:https://www.themoviedb.org/movie/1814321/
+DTSTART;VALUE=DATE:20271021
+SUMMARY:🎥 MC Estrela
+UID:fd3b69ba-fcd0-4eb1-a778-af56adfdc533@fd3b.org
+URL:https://www.themoviedb.org/movie/1602988/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270204
-SUMMARY:🎥 A Vida Por Um Sonho
-UID:fa24da7f-803e-4b7c-a294-3edeb7690137@fa24.org
-URL:https://www.themoviedb.org/movie/1372443/
+DTSTART;VALUE=DATE:20270101
+SUMMARY:🎥 A Morte Não Se Farta
+UID:c652f2c7-89ca-4768-8a9c-2a27faa3a520@c652.org
+URL:https://www.themoviedb.org/movie/1280623/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Como Nasce um Assassino
-UID:de2a675a-0619-4259-bf09-e0fd5bd3c4f5@de2a.org
-URL:https://www.themoviedb.org/movie/1084409/
+DTSTART;VALUE=DATE:20270101
+SUMMARY:🎥 Máquina Abdutora
+UID:ceb54b87-0e52-4127-9205-5d4c5d0d8d11@ceb5.org
+URL:https://www.themoviedb.org/movie/1881050/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270325
+SUMMARY:🎥 Interligados
+UID:35c19a15-f712-41b8-82b7-c9e25c2f0bf7@35c1.org
+URL:https://www.themoviedb.org/movie/1718699/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270630
 SUMMARY:🎥 Shrek 5
-UID:283b7122-1001-4630-9f8b-aa495b3d3c1b@283b.org
+UID:5507c34b-c862-42ae-9a93-7033af080ff9@5507.org
 URL:https://www.themoviedb.org/movie/421892/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270929
-SUMMARY:🎥 Depois da Ocupação
-UID:ebc1494a-1bab-4823-a931-20a201babfef@ebc1.org
-URL:https://www.themoviedb.org/movie/550824/
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 Nosso Lar 3: Vida Eterna
+UID:10a7fb7b-0993-4b80-8774-8236cf059e3b@10a7.org
+URL:https://www.themoviedb.org/movie/1508855/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-SUMMARY:🎥 Álibi
-UID:b55e4d31-67e9-4be2-9dac-c04c32e97f3a@b55e.org
-URL:https://www.themoviedb.org/movie/1469522/
+DTSTART;VALUE=DATE:20271216
+SUMMARY:🎥 Vingadores: Guerras Secretas
+UID:e8ca7db3-696d-4c1b-8600-4499561902c3@e8ca.org
+URL:https://www.themoviedb.org/movie/1003598/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270520
-SUMMARY:🎥 Bad Fairies
-UID:dcabdd03-9e58-4c65-b385-f25a375a4b1d@dcab.org
-URL:https://www.themoviedb.org/movie/1138528/
+DTSTART;VALUE=DATE:20270128
+SUMMARY:🎥 A Era do Gelo: Mundo de Lava
+UID:11c22607-87f5-411b-ba3b-ddffdfd27c2d@11c2.org
+URL:https://www.themoviedb.org/movie/1384758/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271125
+SUMMARY:🎥 Frozen III
+UID:253940f2-162c-49e2-9c45-cae4d30e2e1b@2539.org
+URL:https://www.themoviedb.org/movie/1024604/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+SUMMARY:🎥 Se Não Eu\, Quem Vai Fazer Você Feliz?
+UID:cf45ef34-e37a-48fb-9d67-44d00238b64f@cf45.org
+URL:https://www.themoviedb.org/movie/1493762/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271104
+SUMMARY:🎥 Cássia - O Filme
+UID:b31e7f74-92e5-44b7-a254-6bced71d859a@b31e.org
+URL:https://www.themoviedb.org/movie/1577061/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261225
@@ -993,40 +927,22 @@ UID:ffecbe48-5b61-4ca1-8470-f2de28f7e657@ffec.org
 URL:https://www.imdb.com/title/tt35514120/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261214
-SUMMARY:🎥 Zumbis Universitários
-UID:d3536540-5463-4727-978c-500961c0ec31@d353.org
-URL:https://www.themoviedb.org/movie/1875678/
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🎥 Mulher Desconhecida
+UID:b7d8b975-103c-4c5c-8be3-74ba0076f8d2@b7d8.org
+URL:https://www.themoviedb.org/movie/1511780/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270729
-SUMMARY:🎥 Um Lugar Silencioso - Parte III
-UID:5e26de66-3978-4d10-9fd2-b41dc8851604@5e26.org
-URL:https://www.themoviedb.org/movie/1324923/
+DTSTART;VALUE=DATE:20270128
+SUMMARY:🎥 Tom Jobim: Este Seu Olhar
+UID:8c9645ab-b19c-46f7-ba3f-a6656d3704b8@8c96.org
+URL:https://www.themoviedb.org/movie/1747198/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 9 Templos para o Céu
-UID:b53e6c11-5296-47b8-bda7-ddd8f72dbe76@b53e.org
-URL:https://www.themoviedb.org/movie/1046304/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270212
-SUMMARY:🎥 Memorias do Amanhã
-UID:b317dbca-ba92-4901-b905-1658eee30b96@b317.org
-URL:https://www.themoviedb.org/movie/1770147/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261113
-SUMMARY:🎥 How to Rob a Bank
-UID:2181353e-840d-4bc7-bd46-7cd2d658da11@2181.org
-URL:https://www.imdb.com/title/tt35866986/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270204
-SUMMARY:🎥 Karōshi: Código de Honra
-UID:f775062d-f5db-4f60-85a1-b8ff368080ba@f775.org
-URL:https://www.themoviedb.org/movie/1340208/
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 O Delator
+UID:2c24e4f3-87af-4600-99f2-6ded391de2f6@2c24.org
+URL:https://www.themoviedb.org/movie/1256908/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261119
@@ -1035,88 +951,94 @@ UID:8e7fb90d-800c-4175-ad7e-d034dfe9b8ea@8e7f.org
 URL:https://www.imdb.com/title/tt27988879/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270119
-SUMMARY:🎥 JLI JIS
-UID:1a50ce06-f853-4c14-8da6-fe413b4d2b27@1a50.org
-URL:https://www.themoviedb.org/movie/1719552/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270408
-SUMMARY:🎥 Marta
-UID:d1b03db0-59e2-417a-8d7d-1bc8540305f5@d1b0.org
-URL:https://www.themoviedb.org/movie/1624964/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270506
-SUMMARY:🎥 Anything but Ghosts
-UID:7aa6d1e9-fb22-4a5f-ba1a-7755761aa0b9@7aa6.org
-URL:https://www.themoviedb.org/movie/1540936/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271021
-SUMMARY:🎥 Objetos Perdidos
-UID:3183399c-de54-4d08-b948-7cf161582a51@3183.org
-URL:https://www.themoviedb.org/movie/1747597/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20050927
-SUMMARY:🎥 Terra sem Pão
-UID:e4e7cc22-425e-4e9a-9853-ad81f08c0292@e4e7.org
-URL:https://www.themoviedb.org/movie/91/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271105
-SUMMARY:🎥 Charlie vs. a Fábrica de Chocolate
-UID:de54bf35-9459-46c2-bec4-e0cf76f0de99@de54.org
-URL:https://www.themoviedb.org/movie/1673868/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270304
-SUMMARY:🎥 Missão 171
-UID:45fafcf0-14ba-4291-92af-bfb56570b46b@45fa.org
-URL:https://www.themoviedb.org/movie/1557131/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-SUMMARY:🎥 Angry Birds 3: O Filme
-UID:23d3e293-a8d3-42e1-aa6a-b53b93aa4e65@23d3.org
-URL:https://www.themoviedb.org/movie/1300926/
+DTSTART;VALUE=DATE:20261231
+SUMMARY:🎥 Tadaima
+UID:26945e4c-f92d-4ae3-8670-f18c371425d2@2694.org
+URL:https://www.themoviedb.org/movie/1591027/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
-SUMMARY:🎥 Chicas tristes
-UID:c708fb2b-eb04-4f77-b4e6-2b3a2b84bb8b@c708.org
-URL:https://www.themoviedb.org/movie/1536433/
+SUMMARY:🎥 3xHelô
+UID:aec96eb3-c2e5-47d0-b1d5-366849a0f10e@aec9.org
+URL:https://www.themoviedb.org/movie/1443069/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270617
-SUMMARY:🎥 Homem-Aranha: Além do Aranhaverso
-UID:1264f296-b0f5-4b4a-b150-81580745679c@1264.org
-URL:https://www.themoviedb.org/movie/911916/
+DTSTART;VALUE=DATE:20270909
+SUMMARY:🎥 Invocação do Mal: Primeira Comunhão
+UID:83049e8b-ea22-4f66-9e08-764192d95d2f@8304.org
+URL:https://www.themoviedb.org/movie/1544162/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270211
-SUMMARY:🎥 Nárnia: O Sobrinho do Mago
-UID:be07b5a7-92b9-47a8-adf5-cb2f0c5b993d@be07.org
-URL:https://www.themoviedb.org/movie/1147572/
+DTSTART;VALUE=DATE:20270708
+SUMMARY:🎥 Chico Bento 2: Sardade
+UID:eccdeaff-e007-41e1-8d68-9f25782aa8b8@eccd.org
+URL:https://www.themoviedb.org/movie/1615375/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270128
-SUMMARY:🎥 Alice Júnior: Férias de Verão
-UID:bc2b2c46-e335-4188-bbc4-d581b7d46dc1@bc2b.org
-URL:https://www.themoviedb.org/movie/1200804/
+DTSTART;VALUE=DATE:20270212
+SUMMARY:🎥 Memorias do Amanhã
+UID:db6da117-e34e-46cd-8fbb-90cbf172d428@db6d.org
+URL:https://www.themoviedb.org/movie/1770147/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270527
-SUMMARY:🎥 Twisted
-UID:69cdb3b9-c26a-45ac-a68c-4a81bc65e232@69cd.org
-URL:https://www.themoviedb.org/movie/1218062/
+DTSTART;VALUE=DATE:20270116
+SUMMARY:🎥 Eu\, a Kombi e a Garotinha que Encontrei no Meio do Caminho
+UID:2721c776-68f5-445c-9dc2-aee4c8d8c574@2721.org
+URL:https://www.themoviedb.org/movie/1684188/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎥 Senhorita Moxy
-UID:80eca2a9-3675-40cb-950a-8e3ab61c1796@80ec.org
-URL:https://www.themoviedb.org/movie/587357/
+DTSTART;VALUE=DATE:20270429
+SUMMARY:🎥 Everybody Wants to Fuck Me
+UID:cbe460cd-144b-4004-b434-97aa43a1b6d7@cbe4.org
+URL:https://www.themoviedb.org/movie/1559269/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271028
+SUMMARY:🎥 The Last Druid
+UID:7ac63913-985e-4a23-8668-585c98595403@7ac6.org
+URL:https://www.themoviedb.org/movie/1380780/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:19771117
+SUMMARY:🎥 Guerra nas Estrelas
+UID:49269756-64ae-4e5a-a4b1-f1730d62c32a@4926.org
+URL:https://www.themoviedb.org/movie/11/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🎥 Álibi
+UID:784b03bd-fa5e-422c-8d2d-b794782b7687@784b.org
+URL:https://www.themoviedb.org/movie/1469522/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270114
+SUMMARY:🎥 River: Morte Sem Rosto
+UID:55e548ba-c254-4c8c-8735-0398c4869805@55e5.org
+URL:https://www.themoviedb.org/movie/1520592/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270401
+SUMMARY:🎥 27 ans et demi
+UID:d855a09a-0a48-40c9-ae17-6507a09664fb@d855.org
+URL:https://www.themoviedb.org/movie/1256192/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270318
+SUMMARY:🎥 O Rouxinol
+UID:6fb292a2-bb3b-4411-9238-f9dad1ad9883@6fb2.org
+URL:https://www.themoviedb.org/movie/458896/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270325
+SUMMARY:🎥 劇場版 薬屋のひとりごと 亡妃の秘宝
+UID:45f33b71-c1ca-4b0e-8718-255e5f107913@45f3.org
+URL:https://www.themoviedb.org/movie/1566920/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271007
+SUMMARY:🎥 The Haunting of Hotel Transylvania
+UID:1042178a-db36-4c51-aabe-a4d51c38097e@1042.org
+URL:https://www.themoviedb.org/movie/1615938/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261119
@@ -1125,118 +1047,46 @@ UID:4b8684c8-aaab-4f87-b8d1-76ebe79cfd5a@4b86.org
 URL:https://www.imdb.com/title/tt42870035/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎥 As Provadoras de Hitler
-UID:fa658745-a67d-4628-ad88-f2d3a883a7f7@fa65.org
-URL:https://www.themoviedb.org/movie/1291712/
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🎥 Fjord
+UID:6e6b49b0-aff6-4406-bd34-747e306a6850@6e6b.org
+URL:https://www.themoviedb.org/movie/1401459/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270805
-SUMMARY:🎥 Bluey: O Filme
-UID:c47a63ce-77c1-4c39-b270-6d89c9b02c09@c47a.org
-URL:https://www.themoviedb.org/movie/1403836/
+DTSTART;VALUE=DATE:20270729
+SUMMARY:🎥 The Comebacker
+UID:c46f3bca-434c-49c9-90ac-dc7303ac3f9c@c46f.org
+URL:https://www.themoviedb.org/movie/1658611/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-SUMMARY:🎥 O Rio É o Mesmo
-UID:431bc3f4-bdac-42ec-822c-6039bf693e6d@431b.org
-URL:https://www.themoviedb.org/movie/1802656/
+DTSTART;VALUE=DATE:20270929
+SUMMARY:🎥 Depois da Ocupação
+UID:b2c8bd82-bcb4-4714-8248-dd96c5756b94@b2c8.org
+URL:https://www.themoviedb.org/movie/550824/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261231
-SUMMARY:🎥 Tadaima
-UID:316ec446-7838-4cce-8f4e-bef818e40bab@316e.org
-URL:https://www.themoviedb.org/movie/1591027/
+DTSTART;VALUE=DATE:20270923
+SUMMARY:🎥 Blasphemous
+UID:4421d703-2d57-4218-9415-1c6228e04564@4421.org
+URL:https://www.themoviedb.org/movie/1629795/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-SUMMARY:🎥 Covarde
-UID:71db89a6-5d23-45ca-89ca-c23511347b27@71db.org
-URL:https://www.themoviedb.org/movie/1437981/
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🎥 A Vida Por Um Sonho
+UID:431f7894-fa13-46c7-9b66-4d1cc41996c5@431f.org
+URL:https://www.themoviedb.org/movie/1372443/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270520
-SUMMARY:🎥 Chá Revelação
-UID:572d92ad-8522-4a90-ab50-eb94fc4173d7@572d.org
-URL:https://www.themoviedb.org/movie/1421745/
+DTSTART;VALUE=DATE:20270211
+SUMMARY:🎥 Pendulum
+UID:bcca4633-6048-4781-8baf-0ca42a4ce73b@bcca.org
+URL:https://www.themoviedb.org/movie/1380163/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271007
-SUMMARY:🎥 Leandro & Leonardo: Não Aprendi Dizer Adeus
-UID:668d34a1-3026-479d-a332-7b883a5e1b0e@668d.org
-URL:https://www.themoviedb.org/movie/1727503/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20241204
-SUMMARY:🎥 Filhas da Noite
-UID:cdd4d5b4-6d2e-486f-940b-ab8ef4755e59@cdd4.org
-URL:https://www.themoviedb.org/movie/1398369/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
-SUMMARY:🎥 8 Segundos: O Desafio
-UID:186d261c-5cf4-45a5-b27f-fb91449a8fd2@186d.org
-URL:https://www.themoviedb.org/movie/1420851/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270202
-SUMMARY:🎥 INANE FECIT
-UID:15c06ef5-27dc-4592-9f8a-edb7e62e9d61@15c0.org
-URL:https://www.themoviedb.org/movie/1725017/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 Tangles
-UID:91ca2506-8a55-421a-9dae-b5b1fbc7399e@91ca.org
-URL:https://www.themoviedb.org/movie/1316999/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎥 Victor\, como Hugo
-UID:385b93d6-d7ad-4350-bcd1-edfcba34ddc1@385b.org
-URL:https://www.themoviedb.org/movie/1454680/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270422
-SUMMARY:🎥 O Último Dia
-UID:22262f0f-f333-4ede-afbf-b70fb5c53748@2226.org
-URL:https://www.themoviedb.org/movie/1360385/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270708
-SUMMARY:🎥 O Homem do Amanhã
-UID:972cda75-e164-4aa9-9651-62fba3d44943@972c.org
-URL:https://www.themoviedb.org/movie/1523140/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270101
-SUMMARY:🎥 Mão Humana Diz Olá
-UID:3cb05c2d-e491-425a-ae8e-dfc9a31f21de@3cb0.org
-URL:https://www.themoviedb.org/movie/1861086/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Um Homem Perdido
-UID:3883b9e5-375c-4f9a-83c7-6a866d35447b@3883.org
-URL:https://www.themoviedb.org/movie/1530193/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:19930707
-SUMMARY:🎥 Alma Corsária
-UID:4438e9d4-c2fe-4d09-8663-e875bb80e405@4438.org
-URL:https://www.themoviedb.org/movie/183023/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270218
-SUMMARY:🎥 Amor Fora do Mapa
-UID:c8ea8b11-1566-4a6f-9061-e82bc38162f3@c8ea.org
-URL:https://www.themoviedb.org/movie/1125822/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270812
-SUMMARY:🎥 As Tartarugas Ninja: Caos Mutante 2
-UID:ef04b581-946d-479b-b7d7-cef2995cd265@ef04.org
-URL:https://www.themoviedb.org/movie/1156621/
+DTSTART;VALUE=DATE:20270318
+SUMMARY:🎥 Sonic 4: O Filme
+UID:18d38f71-6765-4329-83f4-c0d941748d9c@18d3.org
+URL:https://www.themoviedb.org/movie/1401586/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261225
@@ -1245,46 +1095,76 @@ UID:66027ba0-e739-4dad-b602-6183907c5588@6602.org
 URL:https://www.imdb.com/title/tt26735127/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261104
-SUMMARY:🎥 O Sentido da Vida
-UID:5838e2da-3b4e-4c06-af0d-f24fe90d378c@5838.org
-URL:https://www.themoviedb.org/movie/1476614/
+DTSTART;VALUE=DATE:20270121
+SUMMARY:🎥 Torniquete
+UID:7777c18f-0842-4c74-add2-ab8add24b0bb@7777.org
+URL:https://www.themoviedb.org/movie/1477152/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270401
-SUMMARY:🎥 Mentira Tem Perna Curta
-UID:faeee099-bc4d-4400-a68e-af86ab881b10@faee.org
-URL:https://www.themoviedb.org/movie/1748713/
+SUMMARY:🎥 A Farsa do Sertão
+UID:04c1ee82-2d42-4621-a401-324703d9c332@04c1.org
+URL:https://www.themoviedb.org/movie/1617101/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 Amigos em Fuga
-UID:1087db27-dd89-4c85-94a4-0ca0c9530c98@1087.org
-URL:https://www.themoviedb.org/movie/1492727/
+DTSTART;VALUE=DATE:20271209
+SUMMARY:🎥 Guarda Mato
+UID:516dcf5a-1b83-4d82-a18e-75ebeec99c27@516d.org
+URL:https://www.themoviedb.org/movie/1282338/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270909
-SUMMARY:🎥 Invocação do Mal: Primeira Comunhão
-UID:3b2bd164-abac-4347-9ffd-8adff7c2f524@3b2b.org
-URL:https://www.themoviedb.org/movie/1544162/
+DTSTART;VALUE=DATE:20270708
+SUMMARY:🎥 O Homem do Amanhã
+UID:db93573d-e43a-41e5-a2ab-d6c9f9eca90d@db93.org
+URL:https://www.themoviedb.org/movie/1523140/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Artificial
-UID:75a7bae9-01fd-4806-97c1-72e32f0ee9cf@75a7.org
-URL:https://www.themoviedb.org/movie/1492198/
+DTSTART;VALUE=DATE:20271111
+SUMMARY:🎥 Tomorrow\, and Tomorrow\, and Tomorrow
+UID:40771b02-111d-4b7a-a8cf-8e9d189c8325@4077.org
+URL:https://www.themoviedb.org/movie/1284510/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270325
-SUMMARY:🎥 Interligados
-UID:2353fe91-4a2c-4812-972c-550b4f469a39@2353.org
-URL:https://www.themoviedb.org/movie/1718699/
+DTSTART;VALUE=DATE:20261219
+SUMMARY:🎥 Âmbar: O Valor de Lembrar
+UID:86818ab0-1c36-4abc-99b6-3a40fba9040e@8681.org
+URL:https://www.themoviedb.org/movie/1802144/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 CoComelon: O Filme
-UID:23bf5fba-2a98-4f54-96bb-fa11780fd4b0@23bf.org
-URL:https://www.themoviedb.org/movie/1480503/
+DTSTART;VALUE=DATE:20270131
+SUMMARY:🎥 Não Faltam Parafusos
+UID:f28eff9b-063f-40cc-8e5b-fcd46648b062@f28e.org
+URL:https://www.themoviedb.org/movie/1668360/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270513
+SUMMARY:🎥 O Legado de Mr. Catra
+UID:76e358a6-f7c0-465e-b445-97874925f0b4@76e3.org
+URL:https://www.themoviedb.org/movie/1814321/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270527
+SUMMARY:🎥 Star Wars: Starfighter
+UID:65d6eaa6-6ff0-4df1-a0fd-b31e386612ef@65d6.org
+URL:https://www.themoviedb.org/movie/1417668/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271104
+SUMMARY:🎥 Margie Claus
+UID:2487efbc-be14-417d-86fd-8aaf01fddbff@2487.org
+URL:https://www.themoviedb.org/movie/1290568/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270408
+SUMMARY:🎥 Pânico Calculado
+UID:ba6a9e7c-15a3-40d6-89a1-e0ce31359f78@ba6a.org
+URL:https://www.themoviedb.org/movie/1397972/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270107
+SUMMARY:🎥 Rainha ao Mar
+UID:ca700d7f-b396-4e33-89fb-43fd2b548910@ca70.org
+URL:https://www.themoviedb.org/movie/1021848/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
@@ -1293,40 +1173,46 @@ UID:66689614-4fde-4c72-bb54-069be07590ed@6668.org
 URL:https://www.imdb.com/title/tt28228084/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270712
-SUMMARY:🎥 Dia de Decisão
-UID:5601fb64-72fd-4418-be75-018d3a2786a8@5601.org
-URL:https://www.themoviedb.org/movie/1841325/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261211
-SUMMARY:🎥 Retratos de Você
-UID:3c555929-216f-4c33-9916-90a7a8b1e974@3c55.org
-URL:https://www.themoviedb.org/movie/1870230/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261203
 SUMMARY:🎥 Victorian Psycho
 UID:5f2459da-5bbc-4a6e-86cd-9a3a44b69894@5f24.org
 URL:https://www.imdb.com/title/tt34374553/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261114
-SUMMARY:🎥 Festive Fun with Peppa Cinema Experience
-UID:23835223-425a-4e0b-a825-3258fb82b417@2383.org
-URL:https://www.imdb.com/title/tt46666063/
+DTSTART;VALUE=DATE:20261220
+SUMMARY:🎥 As Visitas
+UID:1d53591e-2b9a-4b75-ae4e-fc1e06d49f7e@1d53.org
+URL:https://www.themoviedb.org/movie/1884329/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271028
-SUMMARY:🎥 The Last Druid
-UID:4790e14a-98bc-4566-88e7-31fff06706a1@4790.org
-URL:https://www.themoviedb.org/movie/1380780/
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🎥 Como Nasce um Assassino
+UID:81a7988e-a59e-47e3-a566-56242035e7a3@81a7.org
+URL:https://www.themoviedb.org/movie/1084409/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270902
-SUMMARY:🎥 Os Simpsons Contra o Futuro: O Filme
-UID:d163d566-1b77-44ec-8500-a225eceb6f9d@d163.org
-URL:https://www.themoviedb.org/movie/1554353/
+DTSTART;VALUE=DATE:20270520
+SUMMARY:🎥 Bad Fairies
+UID:a94baf53-c095-45e4-8681-9ba88f41ae53@a94b.org
+URL:https://www.themoviedb.org/movie/1138528/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261217
+SUMMARY:🎥 Covarde
+UID:2e690c85-18ad-4f0d-be10-4d0952146fe3@2e69.org
+URL:https://www.themoviedb.org/movie/1437981/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270204
+SUMMARY:🎥 Karōshi: Código de Honra
+UID:ed1fb9cf-b5ad-4268-b61a-e4301c9a1817@ed1f.org
+URL:https://www.themoviedb.org/movie/1340208/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270218
+SUMMARY:🎥 O Último Rastro
+UID:c0e64adf-9f82-49bc-8ea3-c7f2b284298f@c0e6.org
+URL:https://www.themoviedb.org/movie/1425472/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261222
@@ -1335,64 +1221,64 @@ UID:8579086f-4709-41ce-8dd0-b155819e5458@8579.org
 URL:https://www.imdb.com/title/tt42040029/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-SUMMARY:🎥 SLEEPLESS
-UID:6f1e97ad-9b64-4e63-b880-dd0818639fde@6f1e.org
-URL:https://www.themoviedb.org/movie/1795580/
+DTSTART;VALUE=DATE:20270401
+SUMMARY:🎥 Mentira Tem Perna Curta
+UID:3b889718-c4aa-4671-a4a7-3e7830e1f89f@3b88.org
+URL:https://www.themoviedb.org/movie/1748713/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-SUMMARY:🎥 Edvard Munch
-UID:81b876b7-261e-47d0-8c8d-20c31005c272@81b8.org
-URL:https://www.themoviedb.org/movie/50254/
+DTSTART;VALUE=DATE:20270429
+SUMMARY:🎥 O Cobrador de Fraque
+UID:9215394e-8f38-40d6-bce4-04e7a800f738@9215.org
+URL:https://www.themoviedb.org/movie/1436369/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 Bruna Surfistinha 2
-UID:cce69ad6-a021-418a-b37d-83e11129de02@cce6.org
-URL:https://www.themoviedb.org/movie/1323717/
+DTSTART;VALUE=DATE:20270128
+SUMMARY:🎥 A Grande Estreia
+UID:4815bb9d-f453-436f-8298-a994416c4536@4815.org
+URL:https://www.themoviedb.org/movie/1391239/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:19610307
-SUMMARY:🎥 Acossado
-UID:0c6ed4f4-ff32-4a36-b4ca-edade1813bf3@0c6e.org
-URL:https://www.themoviedb.org/movie/269/
+DTSTART;VALUE=DATE:20271202
+SUMMARY:🎥 Um Natal de Chocolate
+UID:36b3bf31-f11d-48b5-bf76-7de7660ef0f4@36b3.org
+URL:https://www.themoviedb.org/movie/1795194/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:19750728
-SUMMARY:🎥 Lilian M: Relatório Confidencial
-UID:d8c2d340-2fde-4737-92b2-e95c715470fb@d8c2.org
-URL:https://www.themoviedb.org/movie/121294/
+DTSTART;VALUE=DATE:20271216
+SUMMARY:🎥 O Senhor dos Anéis: A Caçada por Gollum
+UID:a80643d5-1700-4353-94d3-ffcfb8aeaf34@a806.org
+URL:https://www.themoviedb.org/movie/1090869/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261212
-SUMMARY:🎥 Equilíbrio e Graça
-UID:94cc16ad-609f-4593-a39c-33ef5916883e@94cc.org
-URL:https://www.themoviedb.org/movie/422131/
+DTSTART;VALUE=DATE:20261231
+SUMMARY:🎥 Chicas tristes
+UID:7b319e94-0ac6-4da8-99e1-df50661e2743@7b31.org
+URL:https://www.themoviedb.org/movie/1536433/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🎥 Bunker
-UID:f07afce0-fd37-4d10-bf4a-17aec56695c7@f07a.org
-URL:https://www.themoviedb.org/movie/1473784/
+DTSTART;VALUE=DATE:20270930
+SUMMARY:🎥 The Great Beyond
+UID:46a8e4ef-13f1-40af-a50e-89df7719b673@46a8.org
+URL:https://www.themoviedb.org/movie/1288211/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270617
-SUMMARY:🎥 Movido Pela Arte
-UID:297a112a-de9a-432d-8a7f-c571021b14bb@297a.org
-URL:https://www.themoviedb.org/movie/1533397/
+DTSTART;VALUE=DATE:20270318
+SUMMARY:🎥 Cabras da Peste 2: Miami Vixe
+UID:8c2ce002-0951-4581-80b9-58f33928c8bb@8c2c.org
+URL:https://www.themoviedb.org/movie/1403869/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270819
-SUMMARY:🎥 Groove Tails
-UID:bceb9eb1-c4e6-4a90-8c9e-31d4b6332838@bceb.org
-URL:https://www.themoviedb.org/movie/1360785/
+DTSTART;VALUE=DATE:20270325
+SUMMARY:🎥 Apenas 3 Meninas
+UID:2bb4373d-84e8-4925-94ea-cecbd180eed6@2bb4.org
+URL:https://www.themoviedb.org/movie/1452644/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270902
-SUMMARY:🎥 In Love
-UID:8718071d-429a-4b56-8088-33f5434ae63d@8718.org
-URL:https://www.themoviedb.org/movie/1563800/
+DTSTART;VALUE=DATE:20270603
+SUMMARY:🎥 John Rambo
+UID:09ab6460-f23d-4b2e-a764-82cd3d72d2a7@09ab.org
+URL:https://www.themoviedb.org/movie/1150369/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
@@ -1401,75 +1287,39 @@ UID:c369ad29-62e4-475b-adf1-a75d283214e1@c369.org
 URL:https://www.imdb.com/title/tt35257441/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271104
-SUMMARY:🎥 Capitão Adriano
-UID:42c275d1-dc18-4970-82de-31868b84f11c@42c2.org
-URL:https://www.themoviedb.org/movie/1762811/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270204
-SUMMARY:🎥 Vestígios
-UID:706f8e82-20cd-4829-8566-243c8cc6cb96@706f.org
-URL:https://www.themoviedb.org/movie/1425859/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261126
 SUMMARY:🎥 Home
 UID:5fe1d9aa-359f-4497-a217-781eb8710644@5fe1.org
 URL:https://www.imdb.com/title/tt27983468/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271209
-SUMMARY:🎥 Anjos da Lei 3
-UID:9b36f7c5-f0a5-490a-8613-1447d1b2ff64@9b36.org
-URL:https://www.themoviedb.org/movie/1712303/
+DTSTART;VALUE=DATE:20270617
+SUMMARY:🎥 Movido Pela Arte
+UID:a66a574c-8aef-497c-9598-8e4430fb0872@a66a.org
+URL:https://www.themoviedb.org/movie/1533397/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261111
-SUMMARY:🎥 Soul Patrol
-UID:77cc0c00-dee2-4677-84ad-6b1185ba64c4@77cc.org
-URL:https://www.imdb.com/title/tt38952225/
+DTSTART;VALUE=DATE:20270225
+SUMMARY:🎥 Amigos em Fuga
+UID:195b3eed-d6c3-4838-a875-de268957e666@195b.org
+URL:https://www.themoviedb.org/movie/1492727/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270325
-SUMMARY:🎥 Godzilla e Kong: Supernova
-UID:da398d9d-df0f-49c9-b844-403e967fbdf2@da39.org
-URL:https://www.themoviedb.org/movie/1288438/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-SUMMARY:🎥 Minha Vida com Shurastey
-UID:93d60cd7-319d-4e25-98fd-46edabc5f006@93d6.org
-URL:https://www.themoviedb.org/movie/1433164/
+DTSTART;VALUE=DATE:20270722
+SUMMARY:🎥 Um Filme Minecraft: Ao Quadrado
+UID:f25faf6b-d3ad-4133-b500-b49ffcf71594@f25f.org
+URL:https://www.themoviedb.org/movie/1461519/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270408
-SUMMARY:🎥 Funk
-UID:8bdcfe6f-3858-4c38-84dd-fbf5c122c970@8bdc.org
-URL:https://www.themoviedb.org/movie/1289485/
+SUMMARY:🎥 Cloud Girl
+UID:ca901ecb-6bd2-4783-8adc-091f8e48281c@ca90.org
+URL:https://www.themoviedb.org/movie/1151265/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270304
-SUMMARY:🎥 Gatto
-UID:907af5a7-a3f9-45eb-b517-ebfdc7f61cb1@907a.org
-URL:https://www.themoviedb.org/movie/1497464/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271104
-SUMMARY:🎥 Cássia - O Filme
-UID:4b9ee976-49e7-4f05-91be-c9bb8ef33645@4b9e.org
-URL:https://www.themoviedb.org/movie/1577061/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270311
-SUMMARY:🎥 O Exorcista: Mártires
-UID:206b839e-a344-4963-93f0-fbbd8e4478f1@206b.org
-URL:https://www.themoviedb.org/movie/1297467/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🎥 Lobis-Homem
-UID:23f15177-29f9-4c86-a5c7-0cbba17fecb0@23f1.org
-URL:https://www.themoviedb.org/movie/1421903/
+DTSTART;VALUE=DATE:20270729
+SUMMARY:🎥 Um Lugar Silencioso - Parte III
+UID:47e12d7b-553d-41d4-a29b-98c7692e8ca5@47e1.org
+URL:https://www.themoviedb.org/movie/1324923/
 END:VEVENT
 END:VCALENDAR
